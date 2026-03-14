@@ -18,11 +18,11 @@ public class TypeA extends Thing {
             // 1 = right turn
             // 2 = left turn
             if (i == 1) {
-                rightTurn(t);
+                rightTurn();
             }
 
             if (i == 2) {
-                leftTurn(t);
+                leftTurn();
             }
     }
 }

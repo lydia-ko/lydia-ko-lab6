@@ -14,7 +14,7 @@ public class TypeB extends Thing {
 
     public void maybeTurn(Random rand) {
         timeSinceLast++;
-        if (count == 10) {
+        if (timeSinceLast == 10) {
             // you need to reset the count once it reaches 10
             // 0 = no turn
             // 1 = right turn
@@ -24,11 +24,11 @@ public class TypeB extends Thing {
             int i = rand.nextInt(3);
 
             if (i == 1) {
-                rightTurn(t);
+                rightTurn();
             }
 
             if (i == 2) {
-                leftTurn(t);
+                leftTurn();
             }
         }
 
