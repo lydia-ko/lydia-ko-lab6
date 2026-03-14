@@ -41,5 +41,6 @@ public abstract class Thing {
     }
 
     // the reason why its maybe is because whether the Thing turns depends on which type of Thing (e.g., typeA, typeB, typeC) it is following.
+    // its also abstract because it is implemented differently for each child class
     public abstract void maybeTurn(Random rand);
 }
