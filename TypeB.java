@@ -3,23 +3,23 @@
 import java.util.*;
 
 public class TypeB extends Thing {
-    private int count;
+    private int timeSinceLast;
 
     public TypeB (int row, int col, char lab) {
         // this is calling the row, col, lab from the parent class Thing
         super(row, col, lab);
         // this is to keep track of how many rounds/whether it has reached the 10th round
-        count = 0;
+        timeSinceLast = 0;
     }
 
     public void maybeTurn(Random rand) {
-        count++;
+        timeSinceLast++;
         if (count == 10) {
             // you need to reset the count once it reaches 10
             // 0 = no turn
             // 1 = right turn
             // 2 = left turn
-            count = 0;
+            timeSinceLast = 0;
 
             int i = rand.nextInt(3);
 

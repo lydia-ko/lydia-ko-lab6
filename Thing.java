@@ -36,7 +36,7 @@ public abstract class Thing {
 
     // took it from DotChaser
     // this returns the dot's current position and its type (row, col, lab)
-    public String toString {
+    public String toString() {
         return row + " " + col + " " + lab;
     }
 

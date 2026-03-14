@@ -15,7 +15,7 @@ public class TypeC extends Thing {
         if (turnRight == true) {
             rightTurn();
         } else {
-            leftTurn()
+            leftTurn();
         }
 
         // flip the boolean after causing the motion
