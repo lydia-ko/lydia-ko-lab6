@@ -100,7 +100,7 @@ public class DotChaser {
 
         // Add a typeA thing to the list.
         // (GEE, THAT'S A LOT OF CODE FOR JUST CREATING ONE THING)
-        L.addThing(new TypeA(45,50, 'r'))
+        L.addThing(new TypeA(45,50, 'r'));
         /* 
         Thing tA = new Thing();
         tA.row = 45;
@@ -112,7 +112,7 @@ public class DotChaser {
         */
 
         // Add a typeB thing to the list
-        L.addThing(new TypeB(55, 50, 'b'))
+        L.addThing(new TypeB(55, 50, 'b'));
         /* 
         Thing tB = new Thing();
         tB.row     = 55;
@@ -125,7 +125,7 @@ public class DotChaser {
         L       = nB;
         */
 
-        L.addThing(new TypeC(50, 45, 'y'))
+        L.addThing(new TypeC(50, 45, 'y'));
       }
 
       L.printAll();
