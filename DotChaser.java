@@ -129,18 +129,21 @@ public class DotChaser {
       }
 
       L.printAll();
-      L.moveAll(rand);
-
+      
       // Print out each thing.
       // (SEEMS LIKE A NICE PRINTALL() METHOD CALL WOULD WORK HERE)
       // (SEEMS LIKE A toString() METHOD IN THE CLASS WOULD ALSO BE NICE)
       /* 
       for( Node T = L; T != null; T = T.next )
         System.out.println(T.data.row + " " + T.data.col + " " + T.data.lab);
+      */
 
       System.out.println("done");
       System.out.flush();
 
+      L.moveAll(rand);
+
+      /* 
       // Move each thing.
       // (SEEMS LIKE A NICE MOVEALL() METHOD CALL WOULD WORK HERE)
       for( Node T = L; T != null; T = T.next ) {
